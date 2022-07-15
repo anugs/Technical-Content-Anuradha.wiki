@@ -1,3 +1,11 @@
+# Table of Contents
+1. [Title](#Title-of-the-Document)
+2. [Subtitle](#Subtitle-of-the-Document)
+3. [Insert Table](#Format-to-insert-a-table-in-document)
+4. [Insert Image](#Format-to-insert-an-image-in-a-document)
+5. [Include Email Address](#Format-to-create-a-mail-link-in-a-document)
+
+
 Welcome to the Technical-Content-Anuradha wiki!
 # Title of the Document
 ## Subtitle of the Document
