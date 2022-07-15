@@ -4,6 +4,7 @@
 3. [Insert Table](#Format-to-insert-a-table-in-document)
 4. [Insert Image](#Format-to-insert-an-image-in-a-document)
 5. [Include Email Address](#Format-to-create-a-mail-link-in-a-document)
+6. [Include Youtube Video](#Format-to-include-a-Youtube-video)
 
 
 Welcome to the Technical-Content-Anuradha wiki!
